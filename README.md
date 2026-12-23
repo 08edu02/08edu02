@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=190&section=header&text=Carlos%20Chavarria&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%26%20Computer%20Systems%20Engineer&descSize=18&descAlignY=58" alt="Carlos Chavarria banner" />
+<img src="banner.svg" alt="Carlos Chavarria banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=4FC08D&center=true&vCenter=true&width=700&lines=Building+and+scaling+web+%26+cloud+products;Vue+%C2%B7+Nuxt+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+.NET;AI+integration+%C2%B7+MCP+%C2%B7+real-time+systems;MSc+in+Artificial+Intelligence+(in+progress)" alt="Typing animation" />
@@ -137,8 +137,6 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 
 <img src="https://streak-stats.demolab.com/?user=08edu02&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=08edu02&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-
 </div>
 
 ---
@@ -160,7 +158,5 @@ I'm open to conversations about full stack, cloud and AI-integration work.
 [![Portfolio](https://img.shields.io/badge/Portfolio-edu.devhubteam.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://edu.devhubteam.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlos-chavarria-mujica)
 [![Email](https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:carloseduardo7366@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=110&section=footer" alt="footer" />
 
 </div>
