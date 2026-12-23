@@ -125,12 +125,11 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 
 ## 📈 GitHub activity
 
-<div align="center">
+> [!NOTE]
+> These widgets only count PUBLIC repositories (and public activity by default).
+> Most of my professional work lives in private repos and outside GitHub (Azure DevOps), so the language chart below shows only a small part of what I use.
 
-<!--
-  Note: these widgets only count PUBLIC repositories (and public activity by default).
-  Most of my professional work lives in private repos and outside GitHub, so the language chart below shows only a small part of what I use.
--->
+<div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=08edu02&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=08edu02&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages (public repos)" />
