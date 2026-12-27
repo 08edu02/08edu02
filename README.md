@@ -24,7 +24,7 @@ I like the unglamorous parts of software that make products last: data migration
 
 - 🔭 **Now:** building **Unelia**, a production AI-powered CRM SaaS, at Pointer Legal
 - 🛠️ **On the side:** [**Momentum PDF**](https://momentumpdf.com), a privacy-first PDF toolkit for web and native apps (merge and compress are live)
-- 🎓 **Studying:** MSc in Artificial Intelligence at VIU. My thesis, [**Uncertainty Estimation**](https://github.com/08edu02/uncertainty-estimation-tfm), is developed in a public repository
+- 🎓 **Studying:** MSc in Artificial Intelligence at VIU. My thesis, [**Uncertainty Estimation**](https://github.com/08edu02/uncertainty-estimation-tfm), compares five uncertainty methods in credit risk and medical imaging, and is developed in a public repository
 - 🌱 **Open source:** contributions to [Lemonade](https://github.com/lemonade-sdk/lemonade) and [PrimeVue](https://github.com/primefaces/primevue)
 - 🗣️ **Languages:** Spanish (native) · English (B2, Michigan ECCE)
 
@@ -64,7 +64,7 @@ Platform for managing youth football tournaments and player registrations in Cat
 ### 🏦 Enterprise legacy system migration &nbsp;`Financial institution · Confidential client`
 *Accenti · Aug 2023 – Jun 2024, and again Apr – Jun 2025 · Joined as an intern, then hired full-time*
 
-Part of the team that migrated a financial institution's legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** architecture: 39+ operational screens, complex RDLC reports and business logic on SQL Server. The system is in production and used daily. I joined the project as an intern in August 2023, was hired after proving myself, and was recognized as a **Top 5 developer** of the project. In 2025 I worked on the same system again, stabilizing it, improving it and fixing 33+ complex interfaces.
+Part of the team that migrated a financial institution's legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** architecture: 39+ operational screens, complex RDLC reports and business logic on SQL Server. The system is in production and used daily. I joined the project as an intern in August 2023, was hired after proving myself, and was recognized as a **Top 5 developer** of the project. In 2025 I worked on the same system again, stabilizing it and fixing 33+ complex interfaces.
 
 ---
 
@@ -116,9 +116,37 @@ The interface is available in **Spanish, English, Catalan, Portuguese and Italia
 
 ### 🔬 [Master's thesis: Uncertainty Estimation](https://github.com/08edu02/uncertainty-estimation-tfm) &nbsp;`Research · In progress`
 
-My MSc in Artificial Intelligence thesis at VIU, developed in the open. The public repository is updated as the work advances.
+*Calibration, error detection and abstention: a comparison of five uncertainty methods.* My MSc in Artificial Intelligence thesis at VIU, developed in the open.
 
-<!-- TODO (optional): add one sentence describing the problem and approach, e.g. what kind of models/datasets you study, so readers know what to expect in the repo. -->
+A classifier gives a probability along with its prediction, but that confidence does not always reflect reality. This project compares **five uncertainty-estimation methods** under the same experimental protocol, data splits and metrics, in two independent classification scenarios: **tabular credit-risk data** and **medical images**. It measures:
+- how well **calibrated** each method's confidence is,
+- whether its uncertainty can **detect errors**, and
+- how much the error drops when the model **abstains** on the most uncertain cases, and what coverage is lost.
+
+<details>
+<summary><b>🔬 Methods, models and data</b></summary>
+
+<br/>
+
+| Method | Idea in one line |
+|---|---|
+| **Softmax** (baseline) | Uses the model's maximum predicted probability directly |
+| **Temperature scaling** | Rescales logits with a single parameter fitted on validation data; fixes overconfidence without changing the predicted class |
+| **MC Dropout** | Keeps dropout active at prediction time and measures the spread across several passes |
+| **Deep Ensembles** | Trains several models with different seeds and measures their disagreement |
+| **Conformal prediction** (split) | Returns a set of plausible classes with a coverage guarantee under exchangeability; marginal and class-conditional (Mondrian) variants |
+
+**Base models** (same architecture and tuning budget within each scenario): an MLP and a logistic-regression baseline for tabular data, and a small CNN trained from scratch at 28×28 for images.
+
+**Data** (each scenario is evaluated separately):
+- Tabular: UCI *Default of Credit Card Clients*, 30,000 clients, 23 features, binary default prediction.
+- Medical imaging: PneumoniaMNIST (MedMNIST v2), 5,856 chest X-rays at 28×28, binary normal/pneumonia.
+
+Only public datasets (CC BY 4.0) are used. The repository ships code only (MIT) and downloads the data with a single command.
+
+</details>
+
+The pipeline (training, evaluation, tables and figures, with 5 random seeds) is fully reproducible and regenerated with a single command. Milestone 2 is delivered and milestone 3 is in preparation. The repository documentation is in Spanish.
 
 ---
 
@@ -170,6 +198,8 @@ My MSc in Artificial Intelligence thesis at VIU, developed in the open. The publ
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6E40C9?style=for-the-badge)
+![Uncertainty Estimation](https://img.shields.io/badge/Uncertainty%20Estimation-6E40C9?style=for-the-badge)
+![Conformal Prediction](https://img.shields.io/badge/Conformal%20Prediction-6E40C9?style=for-the-badge)
 
 ---
 
