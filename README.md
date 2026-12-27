@@ -61,10 +61,10 @@ A CRM that centralizes emails, calls, documents, calendar and WhatsApp for law f
 
 Platform for managing youth football tournaments and player registrations in Catalonia. I built the **frontend of the logged-in user area** (the public landing is not my work), designing a modular, reusable Vue component architecture from day one, on **Nuxt + Vuetify** with a **Django** backend.
 
-### 🏦 Enterprise legacy system migration &nbsp;`Confidential client`
-*Accenti · Aug 2023 – Jun 2024 · Joined as an intern, then hired full-time*
+### 🏦 Enterprise legacy system migration &nbsp;`Financial institution · Confidential client`
+*Accenti · Aug 2023 – Jun 2024, and again Apr – Jun 2025 · Joined as an intern, then hired full-time*
 
-Part of the team that migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** architecture: 39+ operational screens, complex RDLC reports and business logic on SQL Server. I joined the project as an intern in August 2023, was hired after proving myself, and was recognized as a **Top 5 developer** of the project.
+Part of the team that migrated a financial institution's legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** architecture: 39+ operational screens, complex RDLC reports and business logic on SQL Server. The system is in production and used daily. I joined the project as an intern in August 2023, was hired after proving myself, and was recognized as a **Top 5 developer** of the project. In 2025 I worked on the same system again, stabilizing it, improving it and fixing 33+ complex interfaces.
 
 ---
 
@@ -75,7 +75,7 @@ Most of my career started on the desktop, and I still build for it.
 | Project | What I did | Stack |
 |---|---|---|
 | **Enterprise legacy migration** <br/> *Accenti, 2023–2024* | Migrated a Visual FoxPro system to C# with 39+ screens, RDLC reports and SQL Server business logic | C#, Windows Forms, RDLC, SQL Server |
-| **Enterprise system maintenance** <br/> *Accenti, 2025* | Stabilized an N-tier system and fixed or optimized 33+ complex interfaces in the Logistics, Cash Register and Reports modules | C#, Windows Forms, SQL Server, Visual FoxPro |
+| **Enterprise system maintenance** <br/> *Accenti, 2025 (same system)* | Stabilized the same N-tier system and fixed or optimized 33+ complex interfaces in the Logistics, Cash Register and Reports modules | C#, Windows Forms, SQL Server, Visual FoxPro |
 | **SPLAFT risk-analysis platform** <br/> *Servisoluciones, 2023 internship* | Led a team of interns building an anti-money-laundering platform from scratch, with an automated risk engine and dynamic PDF/Excel reports | C# .NET, Windows Forms, SQL Server, QuestPDF |
 | **Momentum PDF** <br/> *Personal project* | Cross-platform client with Blazor Hybrid, targeting Windows, macOS, Android and iOS | .NET MAUI, Blazor |
 
