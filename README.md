@@ -3,7 +3,7 @@
 <img src="banner.svg" alt="Carlos Chavarria banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=4FC08D&center=true&vCenter=true&width=700&lines=Building+and+scaling+web+%26+cloud+products;Vue+%C2%B7+Nuxt+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+.NET;AI+integration+%C2%B7+MCP+%C2%B7+real-time+systems;MSc+in+Artificial+Intelligence+(in+progress)" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=4FC08D&center=true&vCenter=true&width=700&lines=Building+and+scaling+web+%26+cloud+products;Vue+%C2%B7+Nuxt+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+.NET;Web%2C+desktop+%26+cross-platform+apps;AI+integration+%C2%B7+MCP+%C2%B7+real-time+systems;MSc+in+Artificial+Intelligence+(in+progress)" alt="Typing animation" />
 </a>
 
 <br/>
@@ -18,13 +18,14 @@
 
 ## 👋 About me
 
-Full Stack Developer and Computer Systems Engineer (**Top 10% of my class**) with **3+ years** of experience building, modernizing and scaling web and cloud solutions on **AWS and Azure**. I'm based in Trujillo, Peru, and work remotely with teams in Spain.
+Full Stack Developer and Computer Systems Engineer (**Top 10% of my class**) with **3+ years** of experience building, modernizing and scaling software on **AWS and Azure**. I work across the stack and across platforms: cloud SaaS products on the web, **desktop enterprise systems** in C# and Windows Forms, and cross-platform apps with **.NET MAUI and Blazor**. I'm based in Trujillo, Peru, and work remotely with teams in Spain.
 
 I like the unglamorous parts of software that make products last: data migrations, performance, testing, code quality and CI/CD. Lately I've been focused on **integrating AI into real products** (prompts, context handling, MCP servers) and on helping teams adopt it in a structured way.
 
 - 🔭 **Now:** building **Unelia**, a production AI-powered CRM SaaS, at Pointer Legal
-- 🎓 **Studying:** MSc in Artificial Intelligence at VIU (thesis topic: *Uncertainty Estimation*)
-- 🌱 **Open source:** contributing to local AI tooling (see below)
+- 🛠️ **On the side:** [**Momentum PDF**](https://momentumpdf.com), a privacy-first PDF toolkit for web and native apps (merge and compress are live)
+- 🎓 **Studying:** MSc in Artificial Intelligence at VIU. My thesis, [**Uncertainty Estimation**](https://github.com/08edu02/uncertainty-estimation-tfm), is developed in a public repository
+- 🌱 **Open source:** contributions to [Lemonade](https://github.com/lemonade-sdk/lemonade) and [PrimeVue](https://github.com/primefaces/primevue)
 - 🗣️ **Languages:** Spanish (native) · English (B2, Michigan ECCE)
 
 ---
@@ -61,9 +62,63 @@ A CRM that centralizes emails, calls, documents, calendar and WhatsApp for law f
 Platform for managing youth football tournaments and player registrations in Catalonia. I built the **frontend of the logged-in user area** (the public landing is not my work), designing a modular, reusable Vue component architecture from day one, on **Nuxt + Vuetify** with a **Django** backend.
 
 ### 🏦 Enterprise legacy system migration &nbsp;`Confidential client`
-*Accenti · Dec 2023 – Jun 2024*
+*Accenti · Aug 2023 – Jun 2024 · Joined as an intern, then hired full-time*
 
-Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** architecture: 39+ operational screens, complex RDLC reports and business logic on SQL Server. Recognized as a **Top 5 developer** of the project.
+Part of the team that migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** architecture: 39+ operational screens, complex RDLC reports and business logic on SQL Server. I joined the project as an intern in August 2023, was hired after proving myself, and was recognized as a **Top 5 developer** of the project.
+
+---
+
+## 🖥️ Desktop & cross-platform experience
+
+Most of my career started on the desktop, and I still build for it.
+
+| Project | What I did | Stack |
+|---|---|---|
+| **Enterprise legacy migration** <br/> *Accenti, 2023–2024* | Migrated a Visual FoxPro system to C# with 39+ screens, RDLC reports and SQL Server business logic | C#, Windows Forms, RDLC, SQL Server |
+| **Enterprise system maintenance** <br/> *Accenti, 2025* | Stabilized an N-tier system and fixed or optimized 33+ complex interfaces in the Logistics, Cash Register and Reports modules | C#, Windows Forms, SQL Server, Visual FoxPro |
+| **SPLAFT risk-analysis platform** <br/> *Servisoluciones, 2023 internship* | Led a team of interns building an anti-money-laundering platform from scratch, with an automated risk engine and dynamic PDF/Excel reports | C# .NET, Windows Forms, SQL Server, QuestPDF |
+| **Momentum PDF** <br/> *Personal project* | Cross-platform client with Blazor Hybrid, targeting Windows, macOS, Android and iOS | .NET MAUI, Blazor |
+
+---
+
+## 🧪 Personal projects & research
+
+### 📄 [Momentum PDF](https://momentumpdf.com) — privacy-first PDF toolkit &nbsp;`Live · Merge & Compress`
+
+PDF tools for the web and as native apps. **Documents are processed on your device and are never uploaded to a server**; the backend only manages user accounts. The source code is in private repositories.
+
+| Feature | Status |
+|---|---|
+| **Merge PDFs:** multiple files, drag to reorder, include or hide each one, live preview | ✅ Live, no account needed |
+| **Compress PDFs:** three levels, powered by a custom engine | ✅ Live, no account needed |
+| **Accounts:** sign-up, email confirmation, password recovery, profile and account deletion | ✅ Live |
+| **Admin panel:** accounts, statistics and action log | ✅ Live, admins only |
+| **Split PDFs** | 🚧 In progress |
+
+The interface is available in **Spanish, English, Catalan, Portuguese and Italian**. The web app is installable as a PWA, and the codebase also targets Windows 10+, macOS 14+, Android 7+ and iOS 15+ (the web version is the one currently published).
+
+<details>
+<summary><b>🔧 Architecture and tech stack</b></summary>
+
+<br/>
+
+**Client** (.NET 11, Blazor WebAssembly and .NET MAUI / Blazor Hybrid)
+- A **custom compression engine written in Rust and compiled to WebAssembly**, so compression runs fully in the browser
+- PdfPig for merging, pdf.js for thumbnails and the Android viewer
+- Tailwind CSS 4 for styling
+
+**API** (REST, C++17 with [Drogon](https://github.com/drogonframework/drogon))
+- PostgreSQL 18, short-lived **JWT** sessions with rotating refresh tokens (one per device; `HttpOnly` cookie option on the web) and **Argon2id** password hashing
+- Request validation and rate limiting on public routes; transactional email with Resend
+- CMake and vcpkg builds; deployed with Docker, GitHub Actions, Nginx and Cloudflare Tunnel
+
+</details>
+
+### 🔬 [Master's thesis: Uncertainty Estimation](https://github.com/08edu02/uncertainty-estimation-tfm) &nbsp;`Research · In progress`
+
+My MSc in Artificial Intelligence thesis at VIU, developed in the open. The public repository is updated as the work advances.
+
+<!-- TODO (optional): add one sentence describing the problem and approach, e.g. what kind of models/datasets you study, so readers know what to expect in the repo. -->
 
 ---
 
@@ -74,8 +129,10 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
 ![PrimeVue](https://img.shields.io/badge/PrimeVue-41B883?style=for-the-badge)
 ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Sass](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
@@ -83,16 +140,26 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%20%2F%20C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
+**Desktop & Cross-platform**
+![.NET](https://img.shields.io/badge/.NET%20%2F%20C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Windows Forms](https://img.shields.io/badge/Windows%20Forms-0078D4?style=for-the-badge)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+
 **Cloud, DevOps & Quality**
 ![AWS](https://img.shields.io/badge/AWS%20Lambda%20%7C%20S3-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqubeserver&logoColor=white)
@@ -111,15 +178,7 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 | Project | Contribution | Status |
 |---|---|---|
 | [**Lemonade**](https://github.com/lemonade-sdk/lemonade) <br/> *Local AI server with AMD GPU/NPU acceleration* | [PR #4192](https://github.com/lemonade-sdk/lemonade/pull/4192): fixes the health endpoint reporting `device: npu` for every `ryzenai-llm` model; it now reports the device each model variant actually uses. C++, with unit tests and hardware validation. | 🟡 Under review |
-| [PrimeVue](https://github.com/primefaces/primevue) | Reported a Popover/MultiSelect positioning bug ([#8468](https://github.com/primefaces/primevue/issues/8468)); maintainers confirmed the cause and announced a fix. | 🟢 Confirmed |
-
----
-
-## 🧪 Personal projects
-
-| Project | What it is | Stack | Status |
-|---|---|---|---|
-| **[Momentum PDF](https://momentumpdf.com/)** | PDF Utilites in All Platforms: Merge, Compress, Slice | .NET MAUI - Blazor | 🚧 In early development |
+| [**PrimeVue**](https://github.com/primefaces/primevue) | Reported a Popover/MultiSelect positioning bug ([#8468](https://github.com/primefaces/primevue/issues/8468)); maintainers confirmed the cause and announced a fix. | 🟢 Confirmed |
 
 ---
 
@@ -127,7 +186,7 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 
 > [!NOTE]
 > These widgets only count PUBLIC repositories (and public activity by default).
-> Most of my professional work lives in private repos and outside GitHub (Azure DevOps), so the language chart below shows only a small part of what I use.
+> Most of my professional work lives in private repos and outside GitHub (Azure DevOps), and Momentum PDF is private too, so the language chart below shows only a small part of what I use.
 
 <div align="center">
 
@@ -142,7 +201,7 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 
 ## 🎓 Education & community
 
-- 🎓 **MSc in Artificial Intelligence**, Universidad Internacional de Valencia (VIU), 2026–2027 *(in progress; thesis: Uncertainty Estimation)*
+- 🎓 **MSc in Artificial Intelligence**, Universidad Internacional de Valencia (VIU), 2026–2027 *(in progress)*. Thesis: [Uncertainty Estimation](https://github.com/08edu02/uncertainty-estimation-tfm), open repository
 - 🎓 **BSc in Computer Systems Engineering**, Universidad Privada del Norte: graduated with the professional title, **Top 10% of class**, weighted average 18/20
 - 🧑‍🏫 **Volunteer Python mentor** in *Pylatino*, the Spanish-language edition of Stanford's **Code in Place**: taught data structures, control flow, computational graphics and an introduction to AI
 
@@ -150,7 +209,7 @@ Migrated a legacy **Visual FoxPro** system to a modern **C# (Windows Forms)** ar
 
 ## 🤝 Let's connect
 
-I'm open to conversations about full stack, cloud and AI-integration work.
+I'm open to conversations about full stack, cloud, desktop and AI-integration work.
 
 <div align="center">
 
