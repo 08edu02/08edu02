@@ -37,8 +37,8 @@ I like the unglamorous parts of software that make products last: data migration
 
 | | | |
 |:--:|:--:|:--:|
-| **96.7%** <br/> smaller initial frontend payload <br/> *(2,000 KB → 67 KB)* | **63,700** <br/> nodes migrated from DynamoDB to PostgreSQL | **9,100+** <br/> records validated by a recursive referential-integrity algorithm |
-| **47%** <br/> less duplicated code <br/> *(8,000+ lines removed)* | **18** <br/> AWS Lambda functions standardized (npm → pnpm) | **39+** <br/> legacy screens migrated from Visual FoxPro to C# |
+| **67%** <br/> less startup JavaScript <br/> *(3,711 KB → 1,226 KB)* | **37,000** <br/> records migrated from DynamoDB to PostgreSQL | **55,000** <br/> references checked in the migration, none broken |
+| **30% → 7%** <br/> duplicated code on the server <br/> *(9% → 1% on the web app)* | **21** <br/> AWS Lambda functions unified on pnpm | **39+** <br/> legacy screens migrated from Visual FoxPro to C# |
 
 ---
 
@@ -51,8 +51,8 @@ A CRM that centralizes emails, calls, documents, calendar and WhatsApp for law f
 
 **My contributions**
 - 💬 **WhatsApp module** using WhatsApp Coexistence: users connect their WhatsApp Business number, import their history, and send and reply in real time with a WhatsApp Web-like experience (stickers, audio, files, contacts). Built on **two AWS Lambda functions and WebSockets**.
-- 🗄️ **Database migration** from DynamoDB to PostgreSQL (1NF/3NF normalization with Python scripts) and a **hybrid architecture**: PostgreSQL + JSONB for transactions, DynamoDB for log traceability.
-- ⚡ **Frontend performance:** lazy-loaded routing cut the initial payload by 96.7%; refactored monolithic Vue components into reusable modules.
+- 🗄️ **Database migration** from DynamoDB to PostgreSQL with a custom Python ETL (37,000 records into 35 relational tables) and a **hybrid architecture**: PostgreSQL + JSONB for transactions, DynamoDB for log traceability.
+- ⚡ **Frontend performance:** lazy-loaded routing cut the startup JavaScript by 67%; refactored monolithic Vue components into reusable modules.
 - 🤖 **AI & MCP:** improved the AI engine's context handling and prompts; added API Key authentication and MCP server integration.
 - 🔌 **Integrations:** Stripe payments, Nylas (email/calendar sync), and multilingual support in five languages.
 - ✅ **Quality:** introduced SonarQube (on-premise) into CI/CD, Vitest unit tests, and AI-ready project docs (`AGENTS.md`, `CLAUDE.md`).
