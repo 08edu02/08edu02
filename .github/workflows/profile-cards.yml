@@ -1,0 +1,59 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-cards.yml"]
+
+permissions:
+  contents: write
+
+env:
+  STREAK: card_width=450&hide_border=true&border_radius=8&disable_animations=true
+  LANGUAGES: layout=compact&langs_count=6&hide=html,jupyter%20notebook&size_weight=0.5&count_weight=0.5&custom_title=Languages%20in%20my%20public%20repos&hide_border=true&border_radius=8&disable_animations=true
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Streak card, light
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: ${{ env.STREAK }}&background=F6F5F3&stroke=D8D3CB&ring=73292D&fire=73292D&currStreakNum=1F1F1B&sideNums=73292D&currStreakLabel=73292D&sideLabels=1F1F1B&dates=56534D
+          path: profile/streak-light.svg
+
+      - name: Streak card, dark
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: ${{ env.STREAK }}&background=1F1F1B&stroke=3C3B35&ring=E89BA0&fire=E89BA0&currStreakNum=F2F0EC&sideNums=E89BA0&currStreakLabel=E89BA0&sideLabels=F2F0EC&dates=B9B4AB
+          path: profile/streak-dark.svg
+
+      - name: Languages card, light
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: ${{ env.LANGUAGES }}&bg_color=F6F5F3&title_color=73292D&text_color=1F1F1B
+          path: profile/languages-light.svg
+          fail_on_error: "true"
+
+      - name: Languages card, dark
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: ${{ env.LANGUAGES }}&bg_color=1F1F1B&title_color=E89BA0&text_color=F2F0EC
+          path: profile/languages-dark.svg
+          fail_on_error: "true"
+
+      - name: Save the cards
+        run: |
+          git add profile
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile cards"
+          git push

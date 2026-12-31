@@ -215,15 +215,19 @@ The pipeline (training, evaluation, tables and figures, with 5 random seeds) is 
 ## 📈 GitHub activity
 
 > [!NOTE]
-> These widgets only count PUBLIC repositories (and public activity by default).
-> Most of my professional work lives in private repos and outside GitHub (Azure DevOps), and Momentum PDF is private too, so the language chart below shows only a small part of what I use.
+> The contributions include my private repositories, but the language chart only reads PUBLIC ones.
+> Most of my professional work lives in private repos and outside GitHub (Azure DevOps), and Momentum PDF is private too, so that chart shows only a small part of what I use.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=08edu02&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=08edu02&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages (public repos)" />
-
-<img src="https://streak-stats.demolab.com/?user=08edu02&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/08edu02/08edu02/main/profile/streak-dark.svg" />
+  <img height="165" src="https://raw.githubusercontent.com/08edu02/08edu02/main/profile/streak-light.svg" alt="Contributions: total, current streak and longest streak" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/08edu02/08edu02/main/profile/languages-dark.svg" />
+  <img height="165" src="https://raw.githubusercontent.com/08edu02/08edu02/main/profile/languages-light.svg" alt="Most used languages in my public repositories" />
+</picture>
 
 </div>
 
