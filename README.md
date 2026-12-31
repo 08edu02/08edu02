@@ -3,12 +3,15 @@
 <img src="banner.svg" alt="Carlos Chavarria banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=4FC08D&center=true&vCenter=true&width=700&lines=Building+and+scaling+web+%26+cloud+products;Vue+%C2%B7+Nuxt+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+.NET;Web%2C+desktop+%26+cross-platform+apps;AI+integration+%C2%B7+MCP+%C2%B7+real-time+systems;MSc+in+Artificial+Intelligence+(in+progress)" alt="Typing animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=E89BA0&center=true&vCenter=true&width=700&lines=Building+and+scaling+web+%26+cloud+products;Vue+%C2%B7+Nuxt+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+.NET;Web%2C+desktop+%26+cross-platform+apps;AI+integration+%C2%B7+MCP+%C2%B7+real-time+systems;MSc+in+Artificial+Intelligence+(in+progress)" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=73292D&center=true&vCenter=true&width=700&lines=Building+and+scaling+web+%26+cloud+products;Vue+%C2%B7+Nuxt+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+.NET;Web%2C+desktop+%26+cross-platform+apps;AI+integration+%C2%B7+MCP+%C2%B7+real-time+systems;MSc+in+Artificial+Intelligence+(in+progress)" alt="Typing animation" />
+  </picture>
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-edu.devhubteam.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://carlos-chavarria.devhubteam.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-carlos--chavarria.devhubteam.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://carlos-chavarria.devhubteam.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlos%20Chavarria-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlos-chavarria-mujica)
 [![Email](https://img.shields.io/badge/Email-carloseduardo7366@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carloseduardo7366@gmail.com)
 
@@ -247,7 +250,7 @@ I'm open to conversations about full stack, cloud, desktop and AI-integration wo
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-edu.devhubteam.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://edu.devhubteam.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-carlos--chavarria.devhubteam.com-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://carlos-chavarria.devhubteam.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlos-chavarria-mujica)
 [![Email](https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:carloseduardo7366@gmail.com)
 
