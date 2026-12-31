@@ -26,7 +26,7 @@ Full Stack Developer and Computer Systems Engineer (**Top 10% of my class**) wit
 I like the unglamorous parts of software that make products last: data migrations, performance, testing, code quality and CI/CD. Lately I've been focused on **integrating AI into real products** (prompts, context handling, MCP servers) and on helping teams adopt it in a structured way.
 
 - 🔭 **Now:** building **Unelia**, a production AI-powered CRM SaaS, at Pointer Legal
-- 🛠️ **On the side:** [**Momentum PDF**](https://momentumpdf.com), a privacy-first PDF toolkit for web and native apps (merge and compress are live)
+- 🛠️ **On the side:** [**Momentum PDF**](https://momentumpdf.com), a privacy-first PDF toolkit for web and native apps (merge and compress are live), and [**AI Local Hub**](https://carlos-chavarria.devhubteam.com/projects/ai-local-hub), an AI chat that runs entirely on my own machines
 - 🎓 **Studying:** MSc in Artificial Intelligence at VIU. My thesis, [**Uncertainty Estimation**](https://github.com/08edu02/uncertainty-estimation-tfm), compares five uncertainty methods in credit risk and medical imaging, and is developed in a public repository
 - 🌱 **Open source:** contributions to [Lemonade](https://github.com/lemonade-sdk/lemonade) and [PrimeVue](https://github.com/primefaces/primevue)
 - 🗣️ **Languages:** Spanish (native) · English (B2, Michigan ECCE)
@@ -117,6 +117,40 @@ The interface is available in **Spanish, English, Catalan, Portuguese and Italia
 
 </details>
 
+### 🏠 [AI Local Hub](https://carlos-chavarria.devhubteam.com/projects/ai-local-hub) — an AI chat that runs entirely on my own machines &nbsp;`Private code`
+
+It splits the work between a desktop PC with an **RTX 3090** and a laptop with an **NPU**, answers from my documents, and understands images and voice. **The models, the documents and the history all live on my machines**, and when the PC is off I can keep chatting on the laptop. The source code is in a private repository; the [case study](https://carlos-chavarria.devhubteam.com/projects/ai-local-hub) has the details and screenshots.
+
+- 🧭 **Custom router:** picks the model and the machine with explainable rules, and moves on to the next one if the first does not start answering within 3 seconds
+- 📚 **My own documents:** searches them by meaning and cites the page; a vision model reads the scanned PDFs
+- 🔐 **Tools with permission:** the model can use tools, but always asks before changing any data
+- 🔄 **Local mode:** without the PC, conversations are stored in SQLite and sync with PostgreSQL later
+- ⚡ **Speed:** more than 70 tokens per second with a 14B model on the RTX 3090, and around 9 on the laptop's NPU
+- ✅ **Quality:** 572 automated tests, strict TypeScript and checks on every change with GitHub Actions
+
+<details>
+<summary><b>🔧 Architecture and tech stack</b></summary>
+
+<br/>
+
+**Agent on each machine** (Node.js, Fastify, SQLite)
+- Measures the hardware and talks to the local engines, **Ollama** and **Lemonade**, through one shared interface
+- Transcribes voice with **Whisper** on the machine itself
+
+**Central server** (NestJS, Prisma, PostgreSQL)
+- Gathers the available models and applies the chosen policy: performance, efficiency, balanced or extended context
+- Splits the documents into fragments and searches them with **Qdrant**
+
+**Web app** (Vue 3, TypeScript, Tailwind CSS 4)
+- Light and dark themes, adapted to mobile
+- Talks to the laptop's agent when the PC is not available
+
+Requests between machines are signed with **HMAC-SHA256**, and the contracts between the three applications are shared and validated with **Zod**.
+
+</details>
+
+This project also led me to contribute to [Lemonade](https://github.com/lemonade-sdk/lemonade), the engine that runs the models on the laptop's NPU ([PR #4192](https://github.com/lemonade-sdk/lemonade/pull/4192)).
+
 ### 🔬 [Master's thesis: Uncertainty Estimation](https://github.com/08edu02/uncertainty-estimation-tfm) &nbsp;`Research · In progress`
 
 *Calibration, error detection and abstention: a comparison of five uncertainty methods.* My MSc in Artificial Intelligence thesis at VIU, developed in the open.
@@ -169,6 +203,8 @@ The pipeline (training, evaluation, tables and figures, with 5 random seeds) is 
 
 **Backend & Data**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -176,6 +212,9 @@ The pipeline (training, evaluation, tables and figures, with 5 random seeds) is 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
@@ -200,6 +239,8 @@ The pipeline (training, evaluation, tables and figures, with 5 random seeds) is 
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Lemonade SDK](https://img.shields.io/badge/Lemonade%20SDK-6E40C9?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6E40C9?style=for-the-badge)
 ![Uncertainty Estimation](https://img.shields.io/badge/Uncertainty%20Estimation-6E40C9?style=for-the-badge)
 ![Conformal Prediction](https://img.shields.io/badge/Conformal%20Prediction-6E40C9?style=for-the-badge)
