@@ -21,12 +21,12 @@
 
 ## 👋 About me
 
-Full Stack Developer and Computer Systems Engineer (**Top 10% of my class**) with **3+ years** of experience building, modernizing and scaling software on **AWS and Azure**. I work across the stack and across platforms: cloud SaaS products on the web, **desktop enterprise systems** in C# and Windows Forms, and cross-platform apps with **.NET MAUI and Blazor**. I'm based in Trujillo, Peru, and work remotely with teams in Spain.
+Full Stack Developer and Computer Systems Engineer (**Top 10% of my class**) with **3+ years** of experience building, modernizing and scaling software on **AWS and Azure**. I work across the stack and across platforms: cloud SaaS products on the web, **desktop enterprise systems** in C# and Windows Forms, and cross-platform apps with **.NET MAUI, Blazor and ASP.NET Core**. I'm based in Trujillo, Peru, and work remotely with teams in Spain.
 
 I like the unglamorous parts of software that make products last: data migrations, performance, testing, code quality and CI/CD. Lately I've been focused on **integrating AI into real products** (prompts, context handling, MCP servers) and on helping teams adopt it in a structured way.
 
 - 🔭 **Now:** building **Unelia**, a production AI-powered CRM SaaS, at Pointer Legal
-- 🛠️ **On the side:** [**Momentum PDF**](https://momentumpdf.com), a privacy-first PDF toolkit for web and native apps (merge and compress are live), and [**AI Local Hub**](https://carlos-chavarria.devhubteam.com/projects/ai-local-hub), an AI chat that runs entirely on my own machines
+- 🛠️ **On the side:** [**Momentum PDF**](https://momentumpdf.com), a privacy-first PDF toolkit for web and native apps (merge and compress are live); [**AI Local Hub**](https://carlos-chavarria.devhubteam.com/projects/ai-local-hub), an AI chat that runs entirely on my own machines; and **Momentum Notes**, a notes app that works offline, in development with ASP.NET Core and .NET MAUI
 - 🎓 **Studying:** MSc in Artificial Intelligence at VIU. My thesis, [**Uncertainty Estimation**](https://github.com/08edu02/uncertainty-estimation-tfm), compares five uncertainty methods in credit risk and medical imaging, and is developed in a public repository
 - 🌱 **Open source:** contributions to [Lemonade](https://github.com/lemonade-sdk/lemonade) and [PrimeVue](https://github.com/primefaces/primevue)
 - 🗣️ **Languages:** Spanish (native) · English (B2, Michigan ECCE)
@@ -151,6 +151,10 @@ Requests between machines are signed with **HMAC-SHA256**, and the contracts bet
 
 This project also led me to contribute to [Lemonade](https://github.com/lemonade-sdk/lemonade), the engine that runs the models on the laptop's NPU ([PR #4192](https://github.com/lemonade-sdk/lemonade/pull/4192)).
 
+### 📝 Momentum Notes — notes that work offline and sync across devices &nbsp;`In development`
+
+A notes app with web and native clients. The API is built with **ASP.NET Core** (.NET 11), **Entity Framework Core** and PostgreSQL, and the clients with **Blazor WebAssembly** and **.NET MAUI**. The API already has accounts with two-factor authentication, an OpenAPI contract and 200+ automated tests with xUnit. The source code is in private repositories.
+
 ### 🔬 [Master's thesis: Uncertainty Estimation](https://github.com/08edu02/uncertainty-estimation-tfm) &nbsp;`Research · In progress`
 
 *Calibration, error detection and abstention: a comparison of five uncertainty methods.* My MSc in Artificial Intelligence thesis at VIU, developed in the open.
@@ -205,6 +209,8 @@ The pipeline (training, evaluation, tables and figures, with 5 random seeds) is 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -280,7 +286,10 @@ The pipeline (training, evaluation, tables and figures, with 5 random seeds) is 
 ## 🎓 Education & community
 
 - 🎓 **MSc in Artificial Intelligence**, Universidad Internacional de Valencia (VIU), 2026–2027 *(in progress)*. Thesis: [Uncertainty Estimation](https://github.com/08edu02/uncertainty-estimation-tfm), open repository
+- 🎓 **Specialization Diploma in Application Development with Artificial Intelligence**, Pontificia Universidad Católica del Perú (PUCP), 2025 (216 h)
 - 🎓 **BSc in Computer Systems Engineering**, Universidad Privada del Norte: graduated with the professional title, **Top 10% of class**, weighted average 18/20
+- 📜 **Software Architecture in .NET 10**, specialization program, Galaxy Training, 2026 (102 h): Layered, Hexagonal and Clean Architecture, with DDD and CQRS. Short course projects: [MediFlow.Clean](https://github.com/08edu02/MediFlow.Clean), [MediFlow.Layered](https://github.com/08edu02/MediFlow.Layered) and [HexagonalApp](https://github.com/08edu02/HexagonalApp)
+- 📜 **.NET 9 Web Developer**, specialization program, Galaxy Training, 2025 (102 h), with a Certificate of Excellence
 - 🧑‍🏫 **Volunteer Python mentor** in *Pylatino*, the Spanish-language edition of Stanford's **Code in Place**: taught data structures, control flow, computational graphics and an introduction to AI
 
 ---
