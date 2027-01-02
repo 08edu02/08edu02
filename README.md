@@ -38,7 +38,7 @@ I like the unglamorous parts of software that make products last: data migration
 | | | |
 |:--:|:--:|:--:|
 | **67%** <br/> less startup JavaScript <br/> *(3,711 KB → 1,226 KB)* | **37,000** <br/> records migrated from DynamoDB to PostgreSQL | **55,000** <br/> references checked in the migration, none broken |
-| **30% → 7%** <br/> duplicated code on the server <br/> *(9% → 1% on the web app)* | **21** <br/> AWS Lambda functions unified on pnpm | **39+** <br/> legacy screens migrated from Visual FoxPro to C# |
+| **29% → 8%** <br/> duplicated code on the server <br/> *(10% → 1% on the web app)* | **21** <br/> AWS Lambda functions unified on pnpm | **39+** <br/> legacy screens migrated from Visual FoxPro to C# |
 
 ---
 
@@ -55,7 +55,7 @@ A CRM that centralizes emails, calls, documents, calendar and WhatsApp for law f
 - ⚡ **Frontend performance:** lazy-loaded routing cut the startup JavaScript by 67%; refactored monolithic Vue components into reusable modules.
 - 🤖 **AI & MCP:** improved the AI engine's context handling and prompts; added API Key authentication and MCP server integration.
 - 🔌 **Integrations:** Stripe payments, Nylas (email/calendar sync), and multilingual support in five languages.
-- ✅ **Quality:** introduced SonarQube (on-premise) into CI/CD, Vitest unit tests, and AI-ready project docs (`AGENTS.md`, `CLAUDE.md`).
+- ✅ **Quality:** 23,000+ Vitest tests and around 800 browser journeys with Playwright, SonarQube on a self-hosted server, and AI-ready project docs (`AGENTS.md`, `CLAUDE.md`).
 
 `Vue.js` `PrimeVue` `Node.js` `TypeScript` `PostgreSQL` `DynamoDB` `AWS Lambda` `WebSockets` `WhatsApp Business Platform` `MCP`
 
@@ -122,11 +122,11 @@ The interface is available in **Spanish, English, Catalan, Portuguese and Italia
 It splits the work between a desktop PC with an **RTX 3090** and a laptop with an **NPU**, answers from my documents, and understands images and voice. **The models, the documents and the history all live on my machines**, and when the PC is off I can keep chatting on the laptop. The source code is in a private repository; the [case study](https://carlos-chavarria.devhubteam.com/projects/ai-local-hub) has the details and screenshots.
 
 - 🧭 **Custom router:** picks the model and the machine with explainable rules, and moves on to the next one if the first does not start answering within 3 seconds
-- 📚 **My own documents:** searches them by meaning and cites the page; a vision model reads the scanned PDFs
+- 📚 **My own documents:** searches them by meaning and cites the page, also offline for the ones I choose; a vision model reads the scanned PDFs
 - 🔐 **Tools with permission:** the model can use tools, but always asks before changing any data
-- 🔄 **Local mode:** without the PC, conversations are stored in SQLite and sync with PostgreSQL later
+- 🔄 **Local mode:** without the PC, everything is stored in SQLite on the laptop and syncs with PostgreSQL later
 - ⚡ **Speed:** more than 70 tokens per second with a 14B model on the RTX 3090, and around 9 on the laptop's NPU
-- ✅ **Quality:** 572 automated tests, strict TypeScript and checks on every change with GitHub Actions
+- ✅ **Quality:** 1,500+ automated tests, full user journeys in a real browser, strict TypeScript and checks on every change with GitHub Actions
 
 <details>
 <summary><b>🔧 Architecture and tech stack</b></summary>
